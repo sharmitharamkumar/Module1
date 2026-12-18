@@ -23,3 +23,4 @@ print(x.imag)
 ## Output
 <img width="1137" height="427" alt="image" src="https://github.com/user-attachments/assets/e571ff8e-24a1-4297-ace4-0fb217534425" />
 ## Result
+Thus, the Python program to create a complex number and display its real and imaginary parts was successfully implemented.
