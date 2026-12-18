@@ -15,3 +15,4 @@ print(men_stepped_on_the_moon)
 ## Output
 <img width="1376" height="392" alt="image" src="https://github.com/user-attachments/assets/8b14d996-459c-425b-a26e-ee6d75104d24" />
 ## Result
+Thus, the Python program to read and print a string using the input() and print() functions was successfully implemented.
